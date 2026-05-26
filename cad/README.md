@@ -9,4 +9,4 @@
 3. `4指（变爪距多物体抓取）/装配/手指平移.SLDASM`
 4. `4指（变爪距多物体抓取）/装配/存储物体.SLDASM`
 
-如果 SolidWorks 提示缺少引用，请在 `4指（变爪距多物体抓取）` 内按同名文件搜索。更详细的结构说明见 [docs/mechanical-design.md](../docs/mechanical-design.md)。
+如果 SolidWorks 提示缺少引用，请在 `4指（变爪距多物体抓取）` 内按同名文件搜索。更详细的结构说明见 [README.md](../README.md)。
