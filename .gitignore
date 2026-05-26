@@ -1,0 +1,32 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+*.env
+
+# Logs / temporary files
+*.log
+*.tmp
+*.bak
+~$*
+
+# Archives generated for sharing
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# Personal report with name/student number. Remove this line if you intentionally want to publish it.
+刘秀路-202300356027-多物体抓取的变刚度软体机械手设计与试验研究.pdf
